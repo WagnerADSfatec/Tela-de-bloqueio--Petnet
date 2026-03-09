@@ -1,0 +1,207 @@
+/* Inicio-Administração-Client/PETS */
+
+/* Importação das fontes */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Roboto:wght@400;500&family=Source+Code+Pro&family=Open+Sans&display=swap');
+
+/* Geral */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', 'Roboto', 'Source Code Pro' ;
+}
+
+:root {
+  --color_01: #3370EB;
+  --color_02: #FFF37A;
+  --color_03: #ffffff;
+  --color_04: #000000;
+  --color_05: #6c757d;
+  --color_06: #f8f9fa;
+}
+
+/* Body */
+body {
+  padding-top: 30px;
+  background-color: var(--color_06);
+  font-family: var(--font-body);
+}
+
+/* Header */
+.header-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.title-section {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.titulo1 {
+  font-family: var(--font-title);
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  padding-top: 20px;
+  color: var(--color_01);
+}
+
+/* Main */
+main {
+  padding-bottom: 70px;
+}
+
+.custom-card {
+  border: 1px solid var(--color_01);
+  border-radius: 20px;
+  padding: 40px 30px;
+  background-color: var(--color_03);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.custom-card:hover {
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+}
+
+.img-cadeado {
+  max-width: 120px;
+  height: auto;
+  border-radius: 12px;
+}
+
+.titulo-card {
+  font-family: var(--font-title);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--color_04);
+  margin-bottom: 15px;
+}
+
+.texto-card {
+  font-size: 1.1rem;
+  color: #4f4f4f;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.box-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+  padding: 10px 0;
+}
+
+.btn-salvar {
+  padding: 12px 32px;
+  border: none;
+  color: var(--color_03);
+  background: var(--color_01);
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: 0.2s ease;
+  min-width: 280px;
+  font-size: 1rem;
+}
+
+.btn-salvar:hover {
+  background: var(--color_03);
+  border: 2px solid var(--color_01);
+  color: var(--color_01);
+  transform: translateY(-1px);
+}
+
+.cadastro-texto {
+  font-size: 1rem;
+  color: var(--color_04);
+  margin-bottom: 25px;
+}
+
+.link-criar-conta {
+  color: var(--color_01);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.link-criar-conta:hover {
+  text-decoration: underline;
+}
+
+.beneficios {
+  border-top: 2px solid #e5e5e5;
+  padding-top: 25px;
+  margin-top: 10px;
+}
+
+.beneficios p {
+  font-size: 1rem;
+  margin-bottom: 12px;
+  color: var(--color_04);
+  line-height: 1.5;
+  text-align: left;
+  max-width: 420px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.check{
+  color: #28a745; /* verde */
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+/* Responsividade */
+@media (max-width: 992px) {
+  .titulo1 {
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+
+   
+  
+  .custom-card {
+    padding: 25px 20px;
+  }
+
+  .titulo-card {
+    font-size: 1.7rem;
+  }
+
+  .texto-card {
+    font-size: 1rem;
+  }
+
+  .btn-salvar {
+    min-width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .custom-card {
+    padding: 55px 55px;
+    margin: 15px;
+  }
+
+  .titulo1 {
+    font-size: 1.7rem;
+  }
+
+  .titulo-card {
+    font-size: 1.5rem;
+  }
+
+  .img-cadeado {
+    max-width: 90px;
+  }
+}
+
+/* Fim-Administração-Client/PETS */
